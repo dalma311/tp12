@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Formulario de registro</title>
+        <style>
+            form{
+                max-width:300px;
+                margin:20px;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+            }
+            label{
+                display:block;
+                margin-top:10px;
+            }
+            input{
+                width:100%;
+                padding:6px;
+                margin-top:4px;
+                box-sizing:border-box;
+            }
+            input:invalid{
+                border:2px;
+            }
+            input:valid{
+                border:2px;
+            }
+            input[type="submit"]{
+                margin-top:15px;
+                background-color:#4caf50;
+                color:white;
+                border:none;
+                cursor:pointer;
+                padding:10px;
+            }
+        </style>
+    </head>
+    <body>
+        <form>
+            <label for="nombre">Nombre:</label>
+            <input type="text"id="nombre"name="nombre"required minlength="3"placeholder="Tu nombre">
+            <label for="correo">Correo:</label>
+            <input type="email"id="correo"name="correo"required placeholder="email@gmail.com">
+            <label for="password">Contraseña:</label>
+            <input type="password" name="password"required minlength="6"placeholder="minimo 6 caracteres">
+            <input type="submit"value="registrarse">
+        </form>
+    </body>
+</html>
